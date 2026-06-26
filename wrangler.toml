@@ -1,0 +1,14 @@
+name = "testwebs-worker"
+main = "worker.js"
+type = "javascript"
+compatibility_date = "2026-06-26"
+workers_dev = true
+
+# Cloudflare account_id を設定してください
+# account_id = "YOUR_ACCOUNT_ID"
+
+[build]
+command = ""
+
+[triggers]
+# 必要に応じてスケジュールや CRON を追加できます
